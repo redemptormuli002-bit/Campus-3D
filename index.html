@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f5f2">
+  <title>Campus 3D | Computer Graphics Project</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">COMPUTER GRAPHICS PROJECT</p>
+        <h1>Campus 3D Explorer</h1>
+      </div>
+      <div class="status">
+        <span class="status-dot"></span>
+        Interactive 3D Campus
+      </div>
+    </header>
+
+    <main>
+      <section class="scene-wrap" aria-label="Interactive three-dimensional campus">
+        <div id="scene"></div>
+        <div class="scene-label">
+          <span class="label-kicker">EXPLORE • DISCOVER • INTERACT</span>
+          <strong>Our Campus in 3D</strong>
+          <small>Explore the buildings and campus facilities</small>
+        </div>
+        <div class="controls">
+          <button id="resetBtn" type="button">Reset View</button>
+          <button id="dayBtn" type="button">Night Mode</button>
+          <button id="wireBtn" type="button">Wireframe</button>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <h2>Explore Campus</h2>
+        <p class="intro">Select a campus location to explore its building and learn more about the facility.</p>
+        <div class="place-list">
+          <button class="place active" data-place="main" type="button"><span class="place-number">01</span><span><strong>Main Administration Building</strong><small>Administration</small></span></button>
+          <button class="place" data-place="library" type="button"><span class="place-number">02</span><span><strong>University Library</strong><small>Study and research</small></span></button>
+          <button class="place" data-place="lecture" type="button"><span class="place-number">03</span><span><strong>Lecture Halls</strong><small>Learning spaces</small></span></button>
+          <button class="place" data-place="lab" type="button"><span class="place-number">04</span><span><strong>Computer Laboratory</strong><small>Technology and practice</small></span></button>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">⌖</div>
+          <div>
+            <strong id="infoTitle">Main Administration Building</strong>
+            <p id="infoText">The main administrative centre of the campus.</p>
+          </div>
+        </div>
+        <div class="hint">
+          <strong>How to explore</strong>
+          <p>Drag to rotate the view, scroll to zoom, and use the campus directory to move between locations. Select objects in the scene to access their 3D controls.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>Campus 3D Explorer · Computer Graphics Project</footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
